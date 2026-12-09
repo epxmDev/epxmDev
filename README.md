@@ -1,51 +1,33 @@
 # EpxmDev
 
-`Frontend Developer` · `Arch Linux User` · `France`
+I'm a programming enthusiast from France. I like exploring different areas of development, learning new languages and experimenting with technologies.
 
-> Creating, learning and building things for the web.
+### Tech Stack
 
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,java,py,rust,bash&theme=dark" />
+</p>
 
-### About
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,nodejs,fastapi&theme=dark" />
+</p>
 
-```ini
-username = EpxmDev
-role     = Frontend Developer
-location = France
-system   = Arch Linux
-```
-
-### Technologies
-
-- **Languages:** JavaScript, Java, Python, Rust, Bash
-- **Frontend:** HTML5, Tailwind CSS
-- **Backend:** Node.js, FastAPI
-- **Tools:** Git, GitHub, Vercel, Cloudflare, Photoshop
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,cloudflare,ps&theme=dark" />
+</p>
 
 ### Projects
 
-| Name | Repository |
-|:--|:--|
-| OmniDev | [epxmDev/OmniDev](https://github.com/epxmDev/OmniDev) |
-| Profile | [epxmDev/epxmDev](https://github.com/epxmDev/epxmDev) |
-
-### Environment
-
-```text
-OS          Arch Linux
-Package     pacman
-Shell       Bash
-```
+- [winxp](https://github.com/epxmDev/winxp)
+- [epxmDev](https://github.com/epxmDev/epxmDev)
 
 ### Contact
 
-- GitHub: [@epxmdev](https://github.com/epxmdev)
+- GitHub: [@epxmDev](https://github.com/epxmDev)
 - Discord: `epxm`
 
 ---
 
-```bash
-$ echo "Keep building."
-```
-
-<sub>© 2026 EpxmDev</sub>
+<p align="center">
+  <sub>© 2026 EpxmDev</sub>
+</p>
