@@ -18,8 +18,8 @@ I'm a programming enthusiast from France. I like exploring different areas of de
 
 ### Projects
 
-- [winxp](https://github.com/epxmDev/winxp)
-- [epxmDev](https://github.com/epxmDev/epxmDev)
+- [winxp](https://github.com/epxmDev/winxp) — Windows XP-inspired theme for SpoTUI.
+- [epxmDev](https://github.com/epxmDev/epxmDev) — GitHub profile README.
 
 ### Contact
 
